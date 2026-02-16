@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CityCare Super Specialty Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CityCare Super Specialty Hospital</h1>
+    <p>Advanced Healthcare With Compassion</p>
+</header>
+
+<nav>
+    <button onclick="showSection('doctors')">Doctors</button>
+    <button onclick="showSection('admitted')">Admitted Patients</button>
+    <button onclick="showSection('discharged')">Discharged Patients</button>
+    <button onclick="showSection('prescribed')">Prescribed Patients</button>
+</nav>
+
+<section id="doctors" class="active">
+    <h2>Our Doctors</h2>
+    <div id="doctorList"></div>
+</section>
+
+<section id="admitted">
+    <h2>Currently Admitted Patients</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Disease</th>
+                <th>Room No</th>
+            </tr>
+        </thead>
+        <tbody id="admittedList"></tbody>
+    </table>
+</section>
+
+<section id="discharged">
+    <h2>Discharged Patients</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Disease</th>
+                <th>Discharge Date</th>
+            </tr>
+        </thead>
+        <tbody id="dischargedList"></tbody>
+    </table>
+</section>
+
+<section id="prescribed">
+    <h2>Prescribed Patients</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Doctor</th>
+                <th>Prescription</th>
+            </tr>
+        </thead>
+        <tbody id="prescribedList"></tbody>
+    </table>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
